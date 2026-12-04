@@ -2,7 +2,7 @@
 
 <!-- ph-badge-start -->
 [![Sonatype Central](https://maven-badges.sml.io/sonatype-central/com.helger.phive.rules/phive-rules-foundations-parent-pom/badge.svg)](https://maven-badges.sml.io/sonatype-central/com.helger.phive.rules/phive-rules-foundations-parent-pom/)
-[![javadoc](https://javadoc.io/badge2/com.helger.phive.rules/phive-rules-brazil/javadoc.svg)](https://javadoc.io/doc/com.helger.phive.rules/phive-rules-brazil)
+[![javadoc](https://javadoc.io/badge2/com.helger.phive.rules/phive-rules-cii/javadoc.svg)](https://javadoc.io/doc/com.helger.phive.rules/phive-rules-cii)
 
 > If this project saved you some time or made your day a little easier, a star would mean a lot — it helps others find it too.
 <!-- ph-badge-end -->
@@ -19,7 +19,6 @@ The shared API used by all rule modules - the validation rules registration SPI 
 
 This project is divided into the following sub-projects:
 * phive-rules-foundations-bom - a Maven Bill of Materials (BOM) that manages the versions of all phive-rules-foundations artefacts (since v5.0.7)
-* phive-rules-brazil - Validation rules for the Brazilian DF-e documents (NF-e/NFC-e, CT-e, CT-e OS, GTV-e, CT-e Simplificado, MDF-e, NFCom, NF3e, BP-e, NFAg, NFGas) and the NFS-e Padrão Nacional (since v5.0.6)
 * phive-rules-cii - Validation rules for pure UN/CEFACT CII (without any Schematron)
 * phive-rules-crs - Validation rules for the OECD Common Reporting Standard (CRS) XML Schema V2.0 and V3.0 (since v5.0.4)
 * phive-rules-ebinterface - Validation rules for Austrian ebInterface
@@ -33,6 +32,8 @@ This project is divided into the following sub-projects:
 
 The Maven coordinates (`com.helger.phive.rules:phive-rules-<format>`) and the VES coordinates of the moved modules are unchanged compared to their previous home in `phive-rules`.
 
+`phive-rules-brazil` (Brazilian DF-e and NFS-e, v5.0.6 to v5.0.8 here) moved to [phive-rules](https://github.com/phax/phive-rules) in v6.0.0, because its schemas change too often for this project. It continues there with v5.1.0, with unchanged Maven and VES coordinates.
+
 The Java code in this project is licensed under the Apache 2 license.
 The code of the validation artefacts used may use a different license.
 
@@ -41,12 +42,6 @@ The code of the validation artefacts used may use a different license.
 Add the following to your `pom.xml` to use this artifact, replacing `x.y.z` with the latest version:
 
 ```xml
-<dependency>
-  <groupId>com.helger.phive.rules</groupId>
-  <artifactId>phive-rules-brazil</artifactId>
-  <version>x.y.z</version>
-</dependency>
-
 <dependency>
   <groupId>com.helger.phive.rules</groupId>
   <artifactId>phive-rules-cii</artifactId>
@@ -126,6 +121,9 @@ Before v5.0.7, `phive-rules-foundations-parent-pom` had to be imported instead, 
 # News and noteworthy
 
 v6.0.0 - work in progress
+* Moved `phive-rules-brazil` to [phive-rules](https://github.com/phax/phive-rules), where it continues with v5.1.0 (Maven and VES coordinates unchanged).
+  The Brazilian schema packages change far more often than the other foundational formats.
+  Users of `phive-rules-brazil` need to switch to `phive-rules-bom` 5.1.0 or later to manage its version.
 * Java 21 is now the minimum requirement
 * Updated to phive 13.0.0, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
 

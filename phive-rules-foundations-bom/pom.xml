@@ -56,11 +56,6 @@
     <dependencies>
       <dependency>
         <groupId>com.helger.phive.rules</groupId>
-        <artifactId>phive-rules-brazil</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>com.helger.phive.rules</groupId>
         <artifactId>phive-rules-cii</artifactId>
         <version>${project.version}</version>
       </dependency>

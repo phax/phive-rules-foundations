@@ -6,7 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **phive-rules-foundations** is a Maven multi-module project providing the *foundational* validation rules for [PHIVE](https://github.com/phax/phive) (Philip Helger Integrative Validation Engine): the pure structural (XSD only, **no Schematron**) document formats that other rule sets build upon. The shared registration SPI and helper classes used across the whole phive-rules ecosystem live in the separate `phive-rules-shared` project (sibling repo at `../phive-rules-shared`, Maven artifact `com.helger.phive.rules:phive-rules-shared`), which every module here depends on.
 
-It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 so these rarely-changing foundations can be versioned and released independently. It is versioned separately, **starting at `5.0.0`** (`5.0.x` is based on phive 12 / ph-schematron 10 / Java 17, **`6.0.0`** moved to phive 13 / ph-schematron 11 / Java 21), while `phive-rules` continues on its own `4.x` line and depends on the artifacts built here.
+It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 so these rarely-changing foundations can be versioned and released independently. It is versioned separately, **starting at `5.0.0`** (`5.0.x` is based on phive 12 / ph-schematron 10 / Java 17, **`6.0.0`** moved to phive 13 / ph-schematron 11 / Java 21), while `phive-rules` continues on its own line (`4.x`, then `5.1.0` - there is no 5.0.0, see below) and depends on the artifacts built here.
+
+`phive-rules-brazil` was part of this project from 5.0.6 to 5.0.8 and moved to `phive-rules` (5.1.0) in 6.0.0, because its schema packages change every few weeks - "rarely-changing" is the criterion for a format to live here. Do not add it back; its upstream entries are in the phive-rules manifest.
 
 Part of the Peppol solution stack: https://github.com/phax/peppol
 
@@ -50,7 +52,7 @@ phive-rules-{format}/
 └── src/test/resources/external/test-files/   # Sample XML documents
 ```
 
-Most XSD schemas come from the underlying binding libraries (`ph-ubl`, `ph-cii`, `ph-ebinterface`, `ph-fatturapa`, …) via their marshallers — those modules register the schemas without shipping their own copies. The modules with no binding library behind them (`phive-rules-brazil`, `phive-rules-crs`, `phive-rules-finvoice`, `phive-rules-ksef`, `phive-rules-osa`, `phive-rules-teapps`) ship the XSDs themselves under `src/main/resources/external/schemas/<version>/`.
+Most XSD schemas come from the underlying binding libraries (`ph-ubl`, `ph-cii`, `ph-ebinterface`, `ph-fatturapa`, …) via their marshallers — those modules register the schemas without shipping their own copies. The modules with no binding library behind them (`phive-rules-crs`, `phive-rules-finvoice`, `phive-rules-ksef`, `phive-rules-osa`, `phive-rules-teapps`) ship the XSDs themselves under `src/main/resources/external/schemas/<version>/`.
 
 ### Shared base: `phive-rules-shared` (external dependency)
 
@@ -107,7 +109,6 @@ Follow the **DVR Coordinate naming conventions** in `../ph-diver/README.md` (sec
 
 ### Modules
 
-- `phive-rules-brazil` — Brazilian DF-e (NF-e, CT-e, MDF-e, NFCom, NF3e, BP-e, NFAg, NFGas) and NFS-e Padrão Nacional; XSDs under `external/schemas/<format>/<schema package>/`, DVR version = layout version + schema package classifier
 - `phive-rules-cii` — pure UN/CEFACT CII
 - `phive-rules-ubl` — pure OASIS UBL
 - `phive-rules-ebinterface` — Austrian ebInterface
