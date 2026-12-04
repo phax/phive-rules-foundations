@@ -125,6 +125,10 @@ Before v5.0.7, `phive-rules-foundations-parent-pom` had to be imported instead, 
 
 # News and noteworthy
 
+v6.0.0 - work in progress
+* Java 21 is now the minimum requirement
+* Updated to phive 13.0.0, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
+
 v5.0.8 - 2026-11-24
 * Added the new Brazilian NF-e/NFC-e schema package "Pacote de Liberação 010h v1.03" (NT 2026.006, NT 2026.008 v1.01 and NT 2026.005) to `phive-rules-brazil` - `nfe` and `nfe-proc` with version `4.0.0-pl010h_v1_03`; version `4.0.0-pl010g_v1_03` is deprecated.
   See https://github.com/phax/phive-rules-foundations/issues/3

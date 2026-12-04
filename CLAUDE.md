@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **phive-rules-foundations** is a Maven multi-module project providing the *foundational* validation rules for [PHIVE](https://github.com/phax/phive) (Philip Helger Integrative Validation Engine): the pure structural (XSD only, **no Schematron**) document formats that other rule sets build upon. The shared registration SPI and helper classes used across the whole phive-rules ecosystem live in the separate `phive-rules-shared` project (sibling repo at `../phive-rules-shared`, Maven artifact `com.helger.phive.rules:phive-rules-shared`), which every module here depends on.
 
-It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 so these rarely-changing foundations can be versioned and released independently. It is versioned separately, **starting at `5.0.0`**, while `phive-rules` continues on its own `4.x` line and depends on the artifacts built here.
+It was extracted from [phive-rules](https://github.com/phax/phive-rules) in 2026 so these rarely-changing foundations can be versioned and released independently. It is versioned separately, **starting at `5.0.0`** (`5.0.x` is based on phive 12 / ph-schematron 10 / Java 17, **`6.0.0`** moved to phive 13 / ph-schematron 11 / Java 21), while `phive-rules` continues on its own `4.x` line and depends on the artifacts built here.
 
 Part of the Peppol solution stack: https://github.com/phax/peppol
 
@@ -21,7 +21,7 @@ mvn test -pl phive-rules-cii                   # Tests for one module
 mvn test -pl phive-rules-ubl -Dtest=UBLValidationTest   # Single test class
 ```
 
-CI targets Java 17 (built/tested on 17, 21, 25), matching `phive-rules`.
+Java 21 is the minimum since v6.0.0 (required by phive 13, ph-schematron 11 and phive-rules-shared 2); `java.version` is set in the parent POM. CI builds/tests on 21 and 25 and deploys snapshots from 21. Use `j21 && mvn ...` locally.
 
 ### Relationship to `phive-rules`
 
@@ -95,15 +95,15 @@ Follow the **DVR Coordinate naming conventions** in `../ph-diver/README.md` (sec
 
 | Dependency | Purpose |
 |---|---|
-| `phive-rules-shared` (1.0.0) | Shared registration SPI + helpers (external, `../phive-rules-shared`) |
-| `phive-parent-pom` (12.1.0) | PHIVE validation engine |
-| `ph-schematron` (10.0.0) | Schematron processing (transitive; not used for rule registration here) |
-| `ph-ubl` (10.2.0) | OASIS UBL bindings (`phive-rules-ubl`) |
-| `ph-cii` (4.1.2) | UN/CEFACT CII bindings (`phive-rules-cii`) |
-| `ph-ebinterface` (8.1.0) | ebInterface bindings (`phive-rules-ebinterface`) |
+| `phive-rules-shared` (2.0.0) | Shared registration SPI + helpers (external, `../phive-rules-shared`) |
+| `phive-bom` (13.0.0) | PHIVE validation engine |
+| `ph-schematron` (11.2.0) | Schematron processing (transitive; not used for rule registration here) |
+| `ph-ubl` (10.3.0) | OASIS UBL bindings (`phive-rules-ubl`) |
+| `ph-cii` (4.1.4) | UN/CEFACT CII bindings (`phive-rules-cii`) |
+| `ph-ebinterface` (8.1.1) | ebInterface bindings (`phive-rules-ebinterface`) |
 | `ph-fatturapa` (3.1.2) | FatturaPA bindings (`phive-rules-fatturapa`) |
-| `ph-commons` (12.3.3) | Core utilities (collections, IO, etc.) |
-| `ph-diver` (4.2.1) | DVR coordinates / VESID |
+| `ph-commons` (12.9.0) | Core utilities (collections, IO, etc.) |
+| `ph-diver` (4.5.0) | DVR coordinates / VESID |
 
 ### Modules
 
