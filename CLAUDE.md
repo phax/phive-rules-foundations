@@ -98,7 +98,7 @@ Follow the **DVR Coordinate naming conventions** in `../ph-diver/README.md` (sec
 | Dependency | Purpose |
 |---|---|
 | `phive-rules-shared` (2.0.0) | Shared registration SPI + helpers (external, `../phive-rules-shared`) |
-| `phive-bom` (13.0.0) | PHIVE validation engine |
+| `phive-bom` (13.0.1) | PHIVE validation engine |
 | `ph-schematron` (11.2.0) | Schematron processing (transitive; not used for rule registration here) |
 | `ph-ubl` (10.3.0) | OASIS UBL bindings (`phive-rules-ubl`) |
 | `ph-cii` (4.1.4) | UN/CEFACT CII bindings (`phive-rules-cii`) |
