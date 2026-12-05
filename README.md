@@ -120,12 +120,12 @@ Before v5.0.7, `phive-rules-foundations-parent-pom` had to be imported instead, 
 
 # News and noteworthy
 
-v6.0.0 - work in progress
+v6.0.0 - 2026-12-05
+* Java 21 is now the minimum requirement
+* Updated to phive 13.0.1, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
 * Moved `phive-rules-brazil` to [phive-rules](https://github.com/phax/phive-rules), where it continues with v5.1.0 (Maven and VES coordinates unchanged).
   The Brazilian schema packages change far more often than the other foundational formats.
   Users of `phive-rules-brazil` need to switch to `phive-rules-bom` 5.1.0 or later to manage its version.
-* Java 21 is now the minimum requirement
-* Updated to phive 13.0.1, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
 * The module tests use the registry based test helpers of `PhiveRulesTestHelper` from phive-rules-shared 2.0.0
 
 v5.0.8 - 2026-11-24
