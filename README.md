@@ -126,6 +126,7 @@ v6.0.0 - work in progress
   Users of `phive-rules-brazil` need to switch to `phive-rules-bom` 5.1.0 or later to manage its version.
 * Java 21 is now the minimum requirement
 * Updated to phive 13.0.1, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
+* The module tests use the registry based test helpers of `PhiveRulesTestHelper` from phive-rules-shared 2.0.0
 
 v5.0.8 - 2026-11-24
 * Added the new Brazilian NF-e/NFC-e schema package "Pacote de Liberação 010h v1.03" (NT 2026.006, NT 2026.008 v1.01 and NT 2026.005) to `phive-rules-brazil` - `nfe` and `nfe-proc` with version `4.0.0-pl010h_v1_03`; version `4.0.0-pl010g_v1_03` is deprecated.

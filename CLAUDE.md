@@ -62,7 +62,7 @@ Package `com.helger.phive.rules.shared`, Maven artifact `com.helger.phive.rules:
 - `ValidationRulesRegistrar` — the discovery/registration engine described above.
 - `DVRHelper` — creates `DVRCoordinate` instances with version parsing (`createCoordinate`).
 - `PhiveRulesInitializationException` — thrown when a prerequisite VES is missing.
-- `PhiveRulesTestHelper` — test utilities (`isContentCorrect`) used by every module's tests.
+- `PhiveRulesTestHelper` — test utilities: `isContentCorrect (executor)`, and on a whole VES registry `getAllMissingRuleResources`, `getAllIncorrectRuleResources` and `getAllTestFileFailures (registry, testFiles[, afterEachFile])`. They return lists of failure messages (no JUnit dependency); every module's `{Format}ValidationTest` (`testFilesExist`, `testSchematronsValid`) and `ValidationExecutionManagerFuncTest` just assert that these lists are empty.
 
 Dependencies of `phive-rules-shared` are deliberately minimal: `slf4j-api` + `phive-xml` (which transitively brings ph-commons, ph-diver and ph-schematron). It has **no** dependency on any document-binding library.
 
