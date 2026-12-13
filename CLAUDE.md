@@ -14,6 +14,8 @@ Part of the Peppol solution stack: https://github.com/phax/peppol
 
 The repository contains 11 XSD-only format modules plus the `phive-rules-foundations-bom` module, a Maven BOM managing the versions of all of them (since v5.0.7). The shared base (`IValidationRulesRegistrarSPI`, `ValidationRulesRegistrar` and the helper classes) is no longer here — it was extracted into the standalone `phive-rules-shared` project and is consumed as an external dependency.
 
+Every format module exposes its own version at runtime via a `CPhiveRules<Format>Version` class in its root package (e.g. `com.helger.phive.ubl.CPhiveRulesUblVersion.BUILD_VERSION` and `BUILD_TIMESTAMP`), read from the Maven-filtered `src/main/resources/<artifactId>-version.properties` of that module via ph-commons `BuildVersionInfo.readFromClassPath` (needs ph-commons 12.9.2 or later). The format modules are independent of each other, so each one has its own class. Each module POM filters all `*.properties` resources of that module, so do not add `.properties` files there containing `${...}` that must stay literal.
+
 ## Build Commands
 
 ```bash

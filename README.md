@@ -120,6 +120,10 @@ Before v5.0.7, `phive-rules-foundations-parent-pom` had to be imported instead, 
 
 # News and noteworthy
 
+v6.0.1 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added a version class with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP` to every format module, read from the build-time generated `<artifactId>-version.properties` of that module - e.g. `CPhiveRulesUblVersion` in `phive-rules-ubl` or `CPhiveRulesCiiVersion` in `phive-rules-cii`
+
 v6.0.0 - 2026-12-05
 * Java 21 is now the minimum requirement
 * Updated to phive 13.0.1, ph-schematron 11.2.0 and phive-rules-shared 2.0.0
