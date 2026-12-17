@@ -104,7 +104,7 @@ Follow the **DVR Coordinate naming conventions** in `../ph-diver/README.md` (sec
 | `ph-schematron` (11.2.0) | Schematron processing (transitive; not used for rule registration here) |
 | `ph-ubl` (10.3.0) | OASIS UBL bindings (`phive-rules-ubl`) |
 | `ph-cii` (4.1.4) | UN/CEFACT CII bindings (`phive-rules-cii`) |
-| `ph-ebinterface` (8.1.1) | ebInterface bindings (`phive-rules-ebinterface`) |
+| `ph-ebinterface` (8.2.0) | ebInterface bindings (`phive-rules-ebinterface`) |
 | `ph-fatturapa` (3.1.2) | FatturaPA bindings (`phive-rules-fatturapa`) |
 | `ph-commons` (12.9.0) | Core utilities (collections, IO, etc.) |
 | `ph-diver` (4.5.0) | DVR coordinates / VESID |

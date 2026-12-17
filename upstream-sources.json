@@ -33,7 +33,7 @@
       "current": "2.5",
       "upstream-latest": "os-UBL-2.5 (2026-08-12); no 2.6 directory yet; ph-ubl 10.3.0 (2026-11-14) has no ph-ubl26",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
+      "last-checked": "2026-12-17",
       "detect": "new os-UBL-*/csd*-UBL-* directories in the listing; plus new ph-ublNN modules in com.helger.ubl:ph-ubl-parent-pom",
       "notes": "A new UBL line (2.6) needs a ph-ubl release and a new initUBLNN method - it is a new family, not a version bump."
     },
@@ -94,15 +94,15 @@
         "at.ebinterface:invoice"
       ],
       "publisher": "AUSTRIAPRO / WKO",
-      "via-library": "com.helger:ph-ebinterface:8.1.1",
+      "via-library": "com.helger:ph-ebinterface:8.2.0",
       "check": "web-page",
       "url": "https://www.wko.at/service/netzwerke/was-ist-ebinterface.html",
       "url-status": "verified",
       "current": "6.1",
       "upstream-latest": "6.1 (2022-08-25) - 7.0 is announced for Q4 2026 but not yet released",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
-      "notes": "https://www.ebinterface.at redirects to the WKO page. The page announces 7.0 (with EN 16931 syntax binding); once released it needs a ph-ebinterface release first. The URL now redirects to https://www.wko.at/netzwerke/was-ist-ebinterface (verified 2026-11-13). 2026-11-24: 7.0 still not released; the austriapro/ebinterface-standards v7 branch (last commit 2024-01-17) has no 7p0 schemas."
+      "last-checked": "2026-12-17",
+      "notes": "https://www.ebinterface.at redirects to the WKO page. The page announces 7.0 (with EN 16931 syntax binding); once released it needs a ph-ebinterface release first. The URL now redirects to https://www.wko.at/netzwerke/was-ist-ebinterface (verified 2026-11-13). 2026-11-24: 7.0 still not released; the austriapro/ebinterface-standards v7 branch (last commit 2024-01-17) has no 7p0 schemas. 2026-12-17: still no 7.0; ph-ebinterface 8.2.0 (2026-12-13) contains no new ebInterface version."
     },
     {
       "id": "facturae",
@@ -118,8 +118,8 @@
       "current": "3.2.2",
       "upstream-latest": "3.2.2",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
-      "notes": "XSDs bundled in this repo. QUESTION: docs/ has Guia_*_Facturae_3_4.pdf - a guide/tool version or a schema version? The URL now redirects to https://www.facturae.gob.es/formato/ultima-version (verified 2026-11-13, still 3.2.2)."
+      "last-checked": "2026-12-17",
+      "notes": "XSDs bundled in this repo. docs/Guia_*_Facturae_3_4.pdf refers to the desktop application \"Aplicaciones Gestión de Facturación Electrónica 3.4\", not to a schema version (verified 2026-12-17). The URL now redirects to https://www.facturae.gob.es/formato/ultima-version (still 3.2.2)."
     },
     {
       "id": "fatturapa",
@@ -135,7 +135,7 @@
       "current": "1.2.4",
       "upstream-latest": "Schema FatturaPA 1.2.4 (valid from 2027-01-11, XSD Last-Modified 2026-11-20, https://www.fatturapa.gov.it/export/documenti/fatturapa/v1.5/Schema_VFPA12_v1.2.4.xsd), Fattura Semplificata 1.0.3, Specifiche tecniche 1.5",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
+      "last-checked": "2026-12-17",
       "notes": "ph-fatturapa 3.1.2 (released 2026-11-24, contains 1.2.4) is used by the pom. Schema_VFPA12_v1.2.4.xsd and Schema_VFPR12_v1.2.4.xsd are byte-identical. 1.2.4 vs 1.2.3: only new RegimeFiscaleType value RF21 (art. 86 D.Lgs. 117/2017) plus documentation (DPR 633/72 -> D.Lgs. 10/2026). Fattura Semplificata (1.0.3) is not covered. 2026-12-04: the XSDs were re-published in place (Last-Modified 2026-11-24/25); they differ from ph-fatturapa docs/1.2.4 only in 4 xs:documentation texts - validation unaffected.",
       "issue": "https://github.com/phax/phive-rules-foundations/issues/4"
     },
@@ -152,8 +152,8 @@
       "url-status": "verified",
       "current": "3.0",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
-      "notes": "The repo Finvoice3.0.xsd (\"Modified 1.11.2019\") differs from the current official schema only in comments (header and a commented-out VatPointDateCode block) - functionally identical. Found via https://www.ediverse.io/en/countries/finland/finvoice-national-standard/ (its link https://www.finanssiala.fi/aineisto/finvoice/ is 404). Finnish page: https://www.finanssiala.fi/aiheet/verkkolaskutus-finvoice/ (finvoice.info redirects there). Implementation guideline updates (e.g. 2025-03-05, 2025-09-16) do not change the schema.",
+      "last-checked": "2026-12-17",
+      "notes": "The repo Finvoice3.0.xsd (\"Modified 1.11.2019\") differs from the current official schema only in comments (header and a commented-out VatPointDateCode block) - functionally identical. Found via https://www.ediverse.io/en/countries/finland/finvoice-national-standard/ (its link https://www.finanssiala.fi/aineisto/finvoice/ is 404). Finnish page: https://www.finanssiala.fi/aiheet/verkkolaskutus-finvoice/ (finvoice.info redirects there). Implementation guideline updates (e.g. 2025-03-05, 2025-09-16) do not change the schema. 2026-12-17: page \"Updated 11 Dec 2026\" for the bank guideline INV05_08_111226 only - no schema change.",
       "upstream-latest": "3.0 - schema Finvoice3.0.xsd dated 1.12.2020 and 27.9.2023 (identical files, header \"Modified 17.12.2020 (back to version 11/2019\"); last guideline change 09 Oct 2025 (bank-specific Credit Note/Reminder guidelines, no schema change)",
       "detect": "the \"Updates and changes\" list and the dated XSD links on the page (a new Finvoice version would appear as a new schema link); hash of https://file.finanssiala.fi/finvoice/Finvoice3.0.xsd and https://file.finanssiala.fi/finvoice/css/270923/Finvoice3.0.xsd"
     },
@@ -171,8 +171,8 @@
       "current": "3.0.0",
       "current-upstream": "FA(3), namespace http://crd.gov.pl/wzor/2025/06/25/13775/",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
-      "notes": "Sources collected in issues #20 and #39. A new FA(n) gets a new crd.gov.pl/wzor/<date>/<id>/ namespace. DVR versions (1.0.0/2.0.0/3.0.0) are repo-internal.",
+      "last-checked": "2026-12-17",
+      "notes": "Sources collected in issues #20 and #39. A new FA(n) gets a new crd.gov.pl/wzor/<date>/<id>/ namespace. DVR versions (1.0.0/2.0.0/3.0.0) are repo-internal. FA_RR(1) (VAT RR invoices for purchases from flat-rate farmers, http://crd.gov.pl/wzor/2026/03/06/14189/, published 2026-03-06, page https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/struktura-logiczna-fa_rr/) is not covered - not needed for now (maintainer decision 2026-12-17).",
       "upstream-latest": "FA(3), published 2025-06-25 (http://crd.gov.pl/wzor/2025/06/25/13775/), mandatory from 2026-02-01",
       "detect": "the page is specific to FA(3) - a successor FA(4) will probably get its own page, so also watch https://ksef.podatki.gov.pl/pliki-do-pobrania-ksef-20/ (the former https://www.podatki.gov.pl/ksef/baza-wiedzy-ksef/pliki-do-pobrania-ksef/ returns 404 since 2026-11-13) and https://ksef.podatki.gov.pl/"
     },
@@ -191,7 +191,7 @@
       "current": "3.0",
       "upstream-latest": "3.0",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
+      "last-checked": "2026-12-17",
       "detect": "hash of the v3 ZIP - NAV re-publishes it with fixes and no version bump",
       "notes": "https://onlineszamla.nav.gov.hu/dokumentaciok is a JS app (not fetchable). Secondary signal: commits on https://github.com/nav-gov-hu/Online-Invoice (last 2026-02-13). 2026-11-13: ZIP SHA-256 05bc28c9... identical to docs/OSA Schemas_v3 2025-08-28.zip."
     },
@@ -208,7 +208,7 @@
       "url-status": "verified",
       "current": "3.0 (schema \"updated 30.9.2019 ROUNDINGS -pattern\")",
       "status": "up-to-date",
-      "last-checked": "2026-12-04",
+      "last-checked": "2026-12-17",
       "notes": "The repo schema teappsxmlv30_schema_invoices_0.xsd was updated on 2026-09-30 and matches upstream (ignoring CR/whitespace). Upstream changed the ROUNDINGS pattern from \\d{0,1} to \\d{0,15} integer digits (2019-09-30). 2.7.2 is legacy upstream.",
       "upstream-latest": "3.0 - schema teappsxmlv30_schema_invoices.xsd \"updated 30.9.2019 ROUNDINGS -pattern\" (Last-Modified 2026-06-04); implementation guide updated 21.5.2026",
       "detect": "hash of https://www.tieto.com/siteassets/04-indtech/teappsxml/teappsxmlv30_schema_invoices.xsd and the \"Updated\" dates on the page",
